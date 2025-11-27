@@ -178,9 +178,6 @@ export default function Home() {
             background: white;
             padding: 0;
           }
-          .print\\:hidden {
-            display: none !important;
-          }
         }
       `}</style>
     </div>
